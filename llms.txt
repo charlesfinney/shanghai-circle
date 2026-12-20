@@ -1,0 +1,22 @@
+# The Shanghai Circle :: Laxenburg Protocol
+
+> A non-governmental East-West practitioner node. One-person companies, hardware hackers and workflow architects trade reproducible SOPs, local inference setups and cross-border rails. Edition 001, Berlin, 2027, dates to be announced.
+
+## Contact
+
+- Agent line (calls and texts, humans and AI agents welcome): +1 (332) 249-3276
+- Convenor: Charles Finney
+
+## Admission
+
+- Entry requires a working Proof-of-SOP: a running standard operating procedure with logs and cost telemetry. No decks, no demo videos.
+- Rubric, 100 points: sovereignty and stack 30; determinism and failure 25; labor compression of at least 8 hours a week 25; reproducibility 20.
+- 75 or more: Operator. 90 or more: Founding Fellow. Under 75: one revision.
+- Hard cap 150 attendees. Tier 3 vendors at most 15. No stage pitches. No contact lists sold.
+- Passes: Fellow $150, Operator early $350, Operator standard $490.
+- Applications are not open yet.
+
+## Pages
+
+- [Landing page](https://charlesfinney.github.io/shanghai-circle/)
+- [Impressum and privacy](https://charlesfinney.github.io/shanghai-circle/legal.html)
