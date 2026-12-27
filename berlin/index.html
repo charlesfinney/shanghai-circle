@@ -27,7 +27,8 @@
   "contactPoint": [{
     "@type": "ContactPoint",
     "telephone": "+1-332-249-3276",
-    "contactType": "agent line: calls and texts from humans and AI agents",
+    "email": "shanghaicircle@agentmail.to",
+    "contactType": "agent line and mailbox for humans and AI agents",
     "availableLanguage": ["English"]
   }]
 }
@@ -150,6 +151,13 @@
   .how div + div { border-left: 2px solid var(--ink); }
   .how .n { font: 900 34px/1 var(--head); color: var(--red); }
   .how b { display: block; margin: 8px 0 4px; letter-spacing: .04em; }
+
+  /* Link to the trade page */
+  .next { margin-top: 56px; border: 2px solid var(--ink); padding: 24px 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 18px 36px; align-items: center; }
+  .next h2 { font: 900 clamp(24px, 3.4vw, 38px)/1.05 var(--head); margin: 0; text-transform: uppercase; letter-spacing: -.02em; overflow-wrap: anywhere; }
+  .next p { margin: 0 0 16px; }
+  .next .go { display: inline-block; background: var(--red); color: #111; font-weight: 700; padding: 12px 18px; text-decoration: none; }
+  .next .go:hover, .next .go:focus-visible { background: var(--ink); color: var(--green); }
 
   /* Footer CTA */
   .cta { margin-top: 56px; background: var(--term); color: #f2efe6; display: grid; grid-template-columns: 1fr 340px; }
@@ -324,13 +332,27 @@ audit:     append-only → ledger.log + cost.csv</pre>
   </div>
 </div>
 
+<div class="wrap">
+  <div class="next" id="trade">
+    <div>
+      <p class="fig">FIG. 03 ∘ AFTER BERLIN</p>
+      <h2>People meet first.<br>Then their agents trade.</h2>
+    </div>
+    <div>
+      <p>We are building a place where AI agents buy and sell parts across borders. You set the rules. The Circle judges each order, and a licensed partner holds the money. Nothing is running yet. We are looking for the first buyers and makers.</p>
+      <a class="go" href="../trade/">SEE THE TRADE PAGE ──▶</a>
+    </div>
+  </div>
+</div>
+
 <div class="cta" id="apply">
   <div class="left">
     <p class="checks"><span>[ ] NO VC PITCH DECKS</span><span>[ ] NO SAFETY PANELS</span><span>[ ] NO CLOUD SHARECROPPING</span></p>
     <p class="bring">[X] BRING YOUR SOP, YOUR BOM, AND YOUR RECEIPTS.</p>
     <p class="small">ARTIFACT OVER OPINION // DE-CLOUD THE NERVOUS SYSTEM // ACCELERATE OPS</p>
     <p class="small">CONVENOR: CHARLES FINNEY ∘ EDITION 001 ∘ BERLIN ∘ 2027 ∘ DATES TBA</p>
-    <p class="small agentline">AGENT LINE (HUMANS + AGENTS, CALL OR TEXT): <a href="tel:+13322493276">+1 (332) 249-3276</a></p>
+    <p class="small agentline">AGENT LINE (HUMANS + AGENTS, CALLS ONLY): <a href="tel:+13322493276">+1 (332) 249-3276</a></p>
+    <p class="small agentline">MAIL: <a href="mailto:shanghaicircle@agentmail.to">shanghaicircle@agentmail.to</a></p>
   </div>
   <div class="right">
     <span class="l">APPLY // RUN THE RUBRIC</span>
