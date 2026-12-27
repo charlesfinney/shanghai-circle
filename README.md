@@ -1,10 +1,9 @@
-# The Shanghai Circle :: Laxenburg Protocol
+# The Shanghai Circle
 
-A non-governmental East-West practitioner node. One-person companies, hardware hackers and workflow architects trade reproducible SOPs, local inference setups and cross-border rails.
+A think tank and a platform for the agentic economy, between China, Europe and America.
 
-**Edition 001 · Berlin · 2027 · dates TBA.** Admission by working Proof-of-SOP. Hard cap 150.
-
-- Site: https://charlesfinney.github.io/shanghai-circle/
+- Home: https://charlesfinney.github.io/shanghai-circle/
+- Berlin 2027, the first gathering: https://charlesfinney.github.io/shanghai-circle/berlin/
+- Trade agents, design stage: https://charlesfinney.github.io/shanghai-circle/trade/
+- Email: shanghaicircle@agentmail.to
 - Convenor: Charles Finney
-
-Bring your SOP, your BOM and your receipts.
