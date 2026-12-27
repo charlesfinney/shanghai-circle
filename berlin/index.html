@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Shanghai Circle :: Laxenburg Protocol · Edition 001 · Berlin 2027</title>
+<meta name="description" content="An East-West network for one-person companies that run AI on their own machines. Berlin 2027, 150 places: bring an SOP that runs, not a pitch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="They want your skull drilled. We want your SOP.">
+<meta property="og:description" content="The Shanghai Circle :: Laxenburg Protocol. Edition 001, Berlin, 2027. Admission by working Proof-of-SOP. Hard cap 150.">
+<meta property="og:url" content="https://charlesfinney.github.io/shanghai-circle/berlin/">
+<meta property="og:image" content="https://charlesfinney.github.io/shanghai-circle/assets/logo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://charlesfinney.github.io/shanghai-circle/berlin/">
+<link rel="icon" href="../assets/logo.jpg">
+<link rel="alternate" type="text/markdown" href="../llms.txt" title="Plain-text summary for AI agents">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Shanghai Circle",
+  "alternateName": "Laxenburg Protocol",
+  "url": "https://charlesfinney.github.io/shanghai-circle/",
+  "logo": "https://charlesfinney.github.io/shanghai-circle/assets/logo.jpg",
+  "slogan": "Scientia omnia vincit",
+  "founder": { "@type": "Person", "@id": "https://charlesfinney.github.io/#charles-finney", "name": "Charles Finney", "url": "https://charlesfinney.github.io/" },
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+1-332-249-3276",
+    "email": "shanghaicircle@agentmail.to",
+    "contactType": "agent line and mailbox for humans and AI agents",
+    "availableLanguage": ["English"]
+  }]
+}
+</script>
+<style>
+  :root {
+    --paper: #ebe5d6;
+    --paper-2: #e2dbc9;
+    --ink: #111111;
+    --red: #e0442c;
+    --green: #39d65b;
+    --term: #0e0e0e;
+    --muted: #4a4a4a;
+    --head: "Arial Black", "Archivo Black", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.55 var(--mono); }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+
+  /* System bar */
+  .sys { background: var(--term); color: var(--green); font-size: 12.5px; letter-spacing: .08em; }
+  .sys .wrap { display: flex; justify-content: space-between; gap: 20px; padding-top: 12px; padding-bottom: 12px; }
+  .sys .right { color: #f2efe6; text-align: right; white-space: nowrap; }
+  .rec { color: var(--red); }
+  .rec::before { content: "■ "; animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* Title row */
+  .titlerow { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0 14px; border-bottom: 2px solid var(--ink); }
+  .brand { color: inherit; text-decoration: none; display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 17px; letter-spacing: .06em; }
+  .brand img { width: 46px; height: 46px; border-radius: 50%; }
+  .brand .sep { color: var(--red); }
+  .years { font-weight: 700; font-size: 17px; letter-spacing: .04em; white-space: nowrap; }
+
+  /* Hero */
+  .hero { position: relative; padding: 26px 0 30px; }
+  .kick { font: 900 clamp(24px, 4.3vw, 50px)/1 var(--head); color: var(--red); text-transform: uppercase; margin: 0 0 6px; letter-spacing: -.01em; }
+  .hero h1 { font: 900 clamp(60px, 12.5vw, 158px)/.86 var(--head); margin: 0; text-transform: uppercase; letter-spacing: -.035em; text-shadow: .035em .035em 0 var(--red); position: relative; z-index: 1; }
+  .tldr { position: relative; z-index: 1; font-size: 18px; line-height: 1.55; max-width: 66ch; margin: 26px 0 0; }
+  .tldr b { background: var(--ink); color: var(--paper); padding: 2px 8px; margin-right: 4px; letter-spacing: .06em; }
+  .halftone { position: absolute; right: -10px; top: 40px; width: clamp(160px, 24vw, 280px); aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle, var(--red) 1.3px, transparent 1.8px) 0 0 / 9px 9px;
+    -webkit-mask: radial-gradient(circle, #000 55%, transparent 71%); mask: radial-gradient(circle, #000 55%, transparent 71%); }
+  .target { position: absolute; right: calc(clamp(160px, 24vw, 280px) * .18); top: calc(40px + clamp(160px, 24vw, 280px) * .18); width: calc(clamp(160px, 24vw, 280px) * .55); aspect-ratio: 1; border: 2px solid var(--ink); border-radius: 50%; display: grid; place-items: center; }
+  .target::after { content: ""; width: 54%; aspect-ratio: 1; border-radius: 50%; background: var(--green); border: 2px solid var(--ink); }
+
+  /* Versus */
+  .versus { display: grid; grid-template-columns: 1fr auto 1fr; gap: 22px; align-items: center; margin: 12px 0 34px; }
+  .box { border: 2px solid var(--ink); padding: 16px 20px; min-height: 100%; }
+  .box .lbl { font-size: 12.5px; letter-spacing: .08em; margin-bottom: 8px; }
+  .cope .lbl { color: var(--red); }
+  .cope ul, .circle ul { list-style: none; margin: 0; padding: 0; font-size: 17px; line-height: 1.6; }
+  .cope li { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
+  .cope li::before { content: "− "; }
+  .circle { background: var(--term); color: var(--green); border-color: var(--term); }
+  .circle .lbl { color: #f2efe6; }
+  .circle li::before { content: "+ "; }
+  .vs { text-align: center; font-weight: 700; }
+  .vs .arrow { color: var(--red); display: block; margin: 8px 0; letter-spacing: -.05em; }
+  .vs .tagm { background: var(--term); color: var(--green); padding: 4px 10px; font-size: 13px; display: inline-block; }
+
+  /* Main grid */
+  .main { display: grid; grid-template-columns: 1fr 300px; gap: 36px; align-items: start; }
+  .fig { font-size: 12.5px; letter-spacing: .08em; margin: 0 0 12px; font-weight: 700; }
+  .path { display: grid; grid-template-columns: 64px 1fr; row-gap: 14px; column-gap: 14px; align-items: center; }
+  .path .yr { font-weight: 700; font-size: 17px; }
+  .path .yr.ink { color: var(--red); }
+  .step { border: 2px solid var(--ink); padding: 12px 14px; font-weight: 700; letter-spacing: .03em; position: relative; }
+  .step.dot { border-style: dotted; }
+  .step.dark { background: var(--term); color: #f2efe6; border-color: var(--term); }
+  .step.dark b { color: var(--green); }
+  .step.redbox { border-color: var(--red); color: var(--red); }
+  .step::after { content: ""; position: absolute; left: 22px; bottom: -16px; height: 14px; border-left: 2px dotted var(--ink); }
+  .step:last-child::after, .step.redbox::after { display: none; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 30px; }
+  .cols h3 { color: var(--red); font-size: 13px; letter-spacing: .08em; margin: 0 0 8px; }
+  .cols p { margin: 0; }
+
+  /* Receipt */
+  .receipt { background: #fbfaf6; padding: 22px 22px 18px; transform: rotate(1.4deg); box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 10px 26px rgba(0,0,0,.12); font-size: 14px; position: relative; }
+  .receipt::before, .receipt::after { content: ""; position: absolute; left: 0; right: 0; height: 8px;
+    background: radial-gradient(circle at 5px 0, transparent 5px, #fbfaf6 5.5px) 0 0 / 10px 8px repeat-x; }
+  .receipt::before { top: -8px; transform: rotate(180deg); }
+  .receipt::after { bottom: -8px; }
+  .receipt h2 { text-align: center; font-size: 15px; letter-spacing: .1em; margin: 0 0 4px; }
+  .receipt .sub { text-align: center; font-size: 11.5px; letter-spacing: .06em; margin: 0 0 12px; }
+  .receipt dl { margin: 0; border-top: 1px dashed #888; padding-top: 10px; }
+  .receipt .row { display: flex; justify-content: space-between; padding: 3px 0; }
+  .receipt dd { margin: 0; font-weight: 700; }
+  .receipt .split { border-top: 1px dashed #888; margin-top: 8px; padding-top: 8px; }
+  .receipt .note { text-align: center; font-size: 12.5px; margin: 14px 0 10px; letter-spacing: .03em; }
+  .barcode { height: 48px; background:
+    repeating-linear-gradient(90deg, #111 0 2px, transparent 2px 4px, #111 4px 5px, transparent 5px 8px, #111 8px 11px, transparent 11px 12px, #111 12px 13px, transparent 13px 16px, #111 16px 17px, transparent 17px 19px); }
+  .receipt .code { text-align: center; font-size: 11.5px; letter-spacing: .14em; margin-top: 6px; }
+
+  /* Greentext / SOP */
+  .fig2head { display: flex; justify-content: space-between; gap: 16px; margin: 46px 0 12px; }
+  .fig2head .red { color: var(--red); font-size: 12.5px; letter-spacing: .08em; font-weight: 700; }
+  .sop { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--ink); }
+  .greentext { background: var(--term); color: var(--green); padding: 20px 22px; font-size: 15px; line-height: 1.7; margin: 0; white-space: pre-wrap; }
+  .skill { background: #fbfaf6; padding: 20px 22px; font-size: 13.5px; line-height: 1.65; margin: 0; white-space: pre-wrap; overflow-x: auto; }
+  .skill .c { color: var(--red); font-weight: 700; }
+  .skill .k { color: #7a7a7a; }
+
+  /* Rubric */
+  .rubric { display: grid; grid-template-columns: 30fr 25fr 25fr 20fr; margin-top: 22px; border: 2px solid var(--ink); font-size: 12.5px; font-weight: 700; letter-spacing: .05em; }
+  .rubric div { padding: 10px 12px; }
+  .rubric .r1 { background: var(--term); color: var(--green); }
+  .rubric .r2 { background: repeating-linear-gradient(45deg, #fbfaf6 0 6px, #ddd6c4 6px 7px); }
+  .rubric .r3 { background: var(--red); color: #fff; }
+  .rubric .r4 { background: var(--paper); }
+  .rubric-note { display: flex; justify-content: space-between; gap: 16px; font-size: 12.5px; margin-top: 8px; letter-spacing: .03em; }
+
+  /* How admission works */
+  .how { margin-top: 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 2px solid var(--ink); }
+  .how div { padding: 18px 20px; }
+  .how div + div { border-left: 2px solid var(--ink); }
+  .how .n { font: 900 34px/1 var(--head); color: var(--red); }
+  .how b { display: block; margin: 8px 0 4px; letter-spacing: .04em; }
+
+  /* Link to the trade page */
+  .next { margin-top: 56px; border: 2px solid var(--ink); padding: 24px 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 18px 36px; align-items: center; }
+  .next h2 { font: 900 clamp(24px, 3.4vw, 38px)/1.05 var(--head); margin: 0; text-transform: uppercase; letter-spacing: -.02em; overflow-wrap: anywhere; }
+  .next p { margin: 0 0 16px; }
+  .next .go { display: inline-block; background: var(--red); color: #111; font-weight: 700; padding: 12px 18px; text-decoration: none; }
+  .next .go:hover, .next .go:focus-visible { background: var(--ink); color: var(--green); }
+
+  /* Footer CTA */
+  .cta { margin-top: 56px; background: var(--term); color: #f2efe6; display: grid; grid-template-columns: 1fr 340px; }
+  .cta .left { padding: 26px 28px; background: var(--paper); color: var(--ink); border-top: 2px solid var(--ink); }
+  .checks { color: var(--red); font-weight: 700; letter-spacing: .04em; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 2px 18px; }
+  .checks span { white-space: nowrap; }
+  .bring { font-weight: 700; margin: 0 0 6px; letter-spacing: .03em; }
+  .small { font-size: 12.5px; letter-spacing: .06em; margin: 4px 0 0; }
+  .agentline { margin-top: 10px; font-weight: 700; }
+  .agentline a { color: var(--red); text-decoration: none; border-bottom: 2px solid var(--red); }
+  .cta .right { padding: 26px 28px; display: flex; flex-direction: column; justify-content: center; }
+  .cta .right .l { font-size: 12.5px; letter-spacing: .12em; }
+  .cta .right .apply { font-size: 24px; font-weight: 700; color: var(--green); margin-top: 8px; }
+  .cta .right .apply::after { content: "_"; animation: blink 1s steps(1) infinite; }
+  .cta .right p { font-size: 13px; color: #bdb8ab; margin: 8px 0 0; }
+
+  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 18px 0 30px; font-size: 12.5px; letter-spacing: .04em; }
+
+  @media (prefers-reduced-motion: reduce) { .rec::before, .cta .right .apply::after { animation: none; } }
+  @media (max-width: 900px) {
+    .main, .cta { grid-template-columns: minmax(0, 1fr); }
+    .receipt { max-width: 360px; margin: 8px auto 0; }
+    .versus { grid-template-columns: 1fr; }
+    .vs .arrow { transform: rotate(90deg); display: inline-block; margin: 6px 12px; }
+    .sop { grid-template-columns: 1fr; }
+    .halftone, .target { opacity: .35; }
+    .how { grid-template-columns: 1fr; }
+    .how div + div { border-left: 0; border-top: 2px solid var(--ink); }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 18px; }
+    .sys .wrap { flex-direction: column; gap: 4px; }
+    .sys .right { text-align: left; }
+    .titlerow { flex-wrap: wrap; }
+    .brand { font-size: 14px; }
+    .cols { grid-template-columns: 1fr; }
+    .rubric { grid-template-columns: 1fr 1fr; }
+    .rubric-note, .fig2head { flex-direction: column; gap: 4px; }
+    .halftone, .target { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sys">
+  <div class="wrap">
+    <div>SYS.OP // NON-GOVERNMENTAL EAST-WEST CYBERNETIC CLEARINGHOUSE<br>PRECEDENT: SCHLOSS LAXENBURG (1972) + PROJECT CYBERSYN + SHENZHEN METAL</div>
+    <div class="right">TSC-MEME-001 ∘ ED.001<br><span class="rec">REC</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="titlerow">
+    <a class="brand" href="../"><img src="../assets/logo.jpg" alt="Shanghai Circle seal: Scientia omnia vincit"><span>THE SHANGHAI CIRCLE <span class="sep">::</span> LAXENBURG PROTOCOL</span></a>
+    <div class="years">1972 &gt;&gt;&gt; 2026</div>
+  </div>
+
+  <header class="hero">
+    <div class="halftone" aria-hidden="true"></div>
+    <div class="target" aria-hidden="true"></div>
+    <p class="kick">They want your skull drilled.</p>
+    <h1>We want<br>your SOP.</h1>
+    <p class="tldr"><b>TL;DR</b> An East-West network for one-person companies that run AI on their own machines. Members trade working SOPs (procedures a machine can run), local AI setups and cross-border sourcing. Berlin 2027, 150 places: bring an SOP that runs, not a pitch. Applications open soon.</p>
+  </header>
+
+  <div class="versus">
+    <div class="box cope">
+      <div class="lbl">[SF COEVCON COPE]</div>
+      <ul>
+        <li>Rented APIs</li>
+        <li>Model therapy / lore</li>
+        <li>BCI skull-tether</li>
+        <li>VC exit liquidity</li>
+      </ul>
+    </div>
+    <div class="vs">vs.<span class="arrow" aria-hidden="true">=========&gt;</span><span class="tagm">"MEME MAGIC"</span></div>
+    <div class="box circle">
+      <div class="lbl">[SHANGHAI CIRCLE]</div>
+      <ul>
+        <li>Weights on disk</li>
+        <li>SKILL.md state machines</li>
+        <li>OPC P&amp;L compression</li>
+        <li>East-West BOM rails</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="main">
+    <div>
+      <p class="fig">FIG. 01 ∘ SIGNAL PATH, LAXENBURG → BARE METAL</p>
+      <div class="path">
+        <div class="yr">1972</div><div class="step">RAND + SOVIET CYBERNETICS ──▶ IIASANET PACKET LINE</div>
+        <div class="yr">2026</div><div class="step dot">HANGZHOU WEIGHTS + SHENZHEN METAL + WYOMING DUNA + LOCAL RIG</div>
+        <div class="yr">T+0</div><div class="step dark"><b>ONE-PERSON VIABLE SYSTEM</b> (STAFFORD BEER VSM ON BARE METAL)</div>
+        <div class="yr ink">INK</div><div class="step redbox">PRINTED IN THE LAXENBURG LEDGER. NO SLIDES. NO TOURISTS.</div>
+      </div>
+
+      <div class="cols">
+        <div>
+          <h3>&gt;&gt;&gt; THE GREAT FILTER IS RENT</h3>
+          <p>SF spent five years asking if the chatbot has feelings and whether you can wire a neural lace into your cortex to keep up with a $200/mo rate-limited wrapper. Meanwhile, open weights on local metal and deterministic state machines let a single operator run a real industrial/B2B shop with zero middlemen.</p>
+        </div>
+        <div>
+          <h3>&gt;&gt;&gt; MEME MAGIC → VIABLE SYSTEM</h3>
+          <p>In 1972, rival cyberneticists wired data lines through the Iron Curtain while politicians postured. The Shanghai Circle is the East-West practitioner node where OPC founders, hardware hackers and workflow architects trade reproducible SOPs, local inference setups and cross-border rails.</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="receipt" aria-label="Admission receipt">
+      <h2>*** ADMISSION RECEIPT ***</h2>
+      <p class="sub">THE SHANGHAI CIRCLE ∘ ED.001 ∘ BERLIN</p>
+      <dl>
+        <div class="row"><dt>PROOF-OF-SOP</dt><dd>≥ 75/100</dd></div>
+        <div class="row"><dt>FOUNDING FELLOW</dt><dd>≥ 90</dd></div>
+        <div class="row"><dt>HARD CAP</dt><dd>150</dd></div>
+        <div class="row"><dt>TIER 3 VENDORS</dt><dd>≤ 15 (10%)</dd></div>
+        <div class="row"><dt>STAGE PITCHES</dt><dd>0</dd></div>
+        <div class="row"><dt>CONTACT LISTS SOLD</dt><dd>0</dd></div>
+        <div class="split">
+          <div class="row"><dt>FELLOW PASS</dt><dd>$150</dd></div>
+          <div class="row"><dt>OPERATOR EARLY</dt><dd>$350</dd></div>
+          <div class="row"><dt>OPERATOR STD</dt><dd>$490</dd></div>
+        </div>
+      </dl>
+      <p class="note">SUBMIT A WORKING PROOF-OF-SOP<br>OR STAY HOME.</p>
+      <div class="barcode" aria-hidden="true"></div>
+      <div class="code">TSC-001-LAXENBURG-0150</div>
+    </aside>
+  </div>
+
+  <div class="fig2head">
+    <p class="fig" style="margin:0">FIG. 02 ∘ GREENTEXT → SOP (SAME POST, TWO LAYERS)</p>
+    <span class="red">SHITPOST ON TOP // ARTIFACT UNDERNEATH</span>
+  </div>
+  <div class="sop">
+<pre class="greentext">&gt;be me
+&gt;one-person company, Brandenburg
+&gt;70B on a retired mining rig
+&gt;cron fires SKILL.md at 03:00
+&gt;invoice out, ledger closed, nobody woke up
+&gt;open X
+&gt;SF still asking if the chatbot is sad
+&gt;mfw my SOP has a kill switch and their roadmap has a skull drill</pre>
+<pre class="skill"><span class="c"># SKILL.md — invoice-close</span>
+trigger:   cron "0 3 * * 1-5"
+model:     local/qwen-70b-q4   <span class="k"># weights on disk</span>
+states:    [PULL, MATCH, DRAFT, HOLD, SEND, LOG]
+guard:
+  schema:  invoice.v3.json     <span class="k"># reject on mismatch</span>
+  amount_gt: 5000 → HOLD       <span class="k"># human signs</span>
+kill:      /etc/tsc/KILL exists → halt, no retry
+rollback:  git revert ledger@{last}
+audit:     append-only → ledger.log + cost.csv</pre>
+  </div>
+
+  <div class="rubric" role="list" aria-label="Proof-of-SOP rubric, 100 points">
+    <div class="r1" role="listitem">30 ∘ SOVEREIGNTY &amp; STACK</div>
+    <div class="r2" role="listitem">25 ∘ DETERMINISM &amp; FAILURE</div>
+    <div class="r3" role="listitem">25 ∘ LABOR COMPRESSION ≥ 8 H/WK</div>
+    <div class="r4" role="listitem">20 ∘ REPRODUCIBILITY</div>
+  </div>
+  <div class="rubric-note">
+    <span>PROOF-OF-SOP RUBRIC, 100 PTS. LOGS + COST TELEMETRY OR IT DIDN'T HAPPEN.</span>
+    <span>75 = OPERATOR ∘ 90 = FOUNDING FELLOW ∘ &lt;75 = ONE REVISION</span>
+  </div>
+
+  <div class="how">
+    <div><span class="n">01</span><b>SUBMIT</b>A working SOP with its logs and cost telemetry. Not a deck. Not a demo video.</div>
+    <div><span class="n">02</span><b>SCORE</b>Run against the 100-point rubric: sovereignty, determinism, labor compression, reproducibility.</div>
+    <div><span class="n">03</span><b>ADMIT</b>75+ is Operator. 90+ is Founding Fellow. Under 75 gets one revision.</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="next" id="trade">
+    <div>
+      <p class="fig">FIG. 03 ∘ AFTER BERLIN</p>
+      <h2>People meet first.<br>Then their agents trade.</h2>
+    </div>
+    <div>
+      <p>We are building a place where AI agents buy and sell parts across borders. You set the rules. The Circle judges each order, and a licensed partner holds the money. Nothing is running yet. We are looking for the first buyers and makers.</p>
+      <a class="go" href="../trade/">SEE THE TRADE PAGE ──▶</a>
+    </div>
+  </div>
+</div>
+
+<div class="cta" id="apply">
+  <div class="left">
+    <p class="checks"><span>[ ] NO VC PITCH DECKS</span><span>[ ] NO SAFETY PANELS</span><span>[ ] NO CLOUD SHARECROPPING</span></p>
+    <p class="bring">[X] BRING YOUR SOP, YOUR BOM, AND YOUR RECEIPTS.</p>
+    <p class="small">ARTIFACT OVER OPINION // DE-CLOUD THE NERVOUS SYSTEM // ACCELERATE OPS</p>
+    <p class="small">CONVENOR: CHARLES FINNEY ∘ EDITION 001 ∘ BERLIN ∘ 2027 ∘ DATES TBA</p>
+    <p class="small agentline">AGENT LINE (HUMANS + AGENTS, CALLS ONLY): <a href="tel:+13322493276">+1 (332) 249-3276</a></p>
+    <p class="small agentline">MAIL: <a href="mailto:shanghaicircle@agentmail.to">shanghaicircle@agentmail.to</a></p>
+  </div>
+  <div class="right">
+    <span class="l">APPLY // RUN THE RUBRIC</span>
+    <span class="apply">APPLICATIONS OPEN SOON</span>
+    <p>Get your SOP running now. The rubric will not grade intentions.</p>
+  </div>
+</div>
+
+<div class="wrap foot">
+  <span>THE SHANGHAI CIRCLE ∘ SCIENTIA OMNIA VINCIT</span>
+  <a href="../">ABOUT THE CIRCLE</a>
+  <a href="../legal.html">IMPRESSUM &amp; PRIVACY</a>
+</div>
+
+</body>
+</html>

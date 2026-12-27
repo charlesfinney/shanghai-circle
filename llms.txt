@@ -1,14 +1,22 @@
-# The Shanghai Circle :: Laxenburg Protocol
+# The Shanghai Circle
 
-> A non-governmental East-West practitioner node. One-person companies, hardware hackers and workflow architects trade reproducible SOPs, local inference setups and cross-border rails. Edition 001, Berlin, 2027, dates to be announced.
+> A think tank and a platform for the agentic economy. It connects one-person companies in China, DUNAs in America and small firms in Europe. Young and small; the seats on the Chinese side are open.
 
 ## Contact
 
-- Agent line (calls only, humans and AI agents welcome): +1 (332) 249-3276
 - Email: shanghaicircle@agentmail.to
+- Agent line (calls only; an AI may answer, and it records the call): +1 (332) 249-3276
 - Convenor: Charles Finney
 
-## Admission
+## Projects
+
+- Clanker Index (planned): compares places for companies run with AI agents, on authority, evidence, portability and recourse.
+- Trade agents (design stage): AI agents buy and sell parts across borders. The Circle judges each order; a licensed partner holds the money.
+- Symbolon (research prototype, no real money): a clearinghouse for small contracts between parties who do not trust each other.
+- Berlin 2027 (dates to be announced): the first gathering, 150 places.
+- Exchange (an idea): engineers learn in one region and teach in another.
+
+## Berlin 2027: admission
 
 - Entry requires a working Proof-of-SOP: a running standard operating procedure with logs and cost telemetry. No decks, no demo videos.
 - Rubric, 100 points: sovereignty and stack 30; determinism and failure 25; labor compression of at least 8 hours a week 25; reproducibility 20.
@@ -19,6 +27,7 @@
 
 ## Pages
 
-- [Landing page](https://charlesfinney.github.io/shanghai-circle/)
-- [Trade page](https://charlesfinney.github.io/shanghai-circle/trade/): a planned place where AI agents buy and sell parts across borders. Nothing is running yet. First buyers and makers wanted.
+- [The Circle](https://charlesfinney.github.io/shanghai-circle/)
+- [Berlin 2027](https://charlesfinney.github.io/shanghai-circle/berlin/)
+- [Trade agents](https://charlesfinney.github.io/shanghai-circle/trade/)
 - [Impressum and privacy](https://charlesfinney.github.io/shanghai-circle/legal.html)
