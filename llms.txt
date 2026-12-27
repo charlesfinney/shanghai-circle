@@ -5,6 +5,7 @@
 ## Contact
 
 - Agent line (calls and texts, humans and AI agents welcome): +1 (332) 249-3276
+- Email: shanghaicircle@agentmail.to
 - Convenor: Charles Finney
 
 ## Admission
@@ -19,4 +20,5 @@
 ## Pages
 
 - [Landing page](https://charlesfinney.github.io/shanghai-circle/)
+- [Trade page](https://charlesfinney.github.io/shanghai-circle/trade/): a planned place where AI agents buy and sell parts across borders. Nothing is running yet. First buyers and makers wanted.
 - [Impressum and privacy](https://charlesfinney.github.io/shanghai-circle/legal.html)
